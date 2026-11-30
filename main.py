@@ -175,7 +175,7 @@ async def main() -> None:
     try:
         site = web.TCPSite(runner, OVERLAY_HOST, OVERLAY_PORT)
         await site.start()
-        LOGGER.info("OBS chat overlay available at http://%s:%s", OVERLAY_HOST, OVERLAY_PORT)
+        LOGGER.info("OBS timer overlay available at http://%s:%s", OVERLAY_HOST, OVERLAY_PORT)
         async with ChatBot(timer) as bot:
             await bot.login()
             await bot.start(
