@@ -133,7 +133,7 @@ class ChatBot(commands.AutoBot):
         })
 
     async def event_bits_use(self, payload) -> None:
-        await add_time(self.timer, payload.bits * 30, "bits")
+        await add_time(self.timer, payload.bits * 3, "bits")
 
     async def event_follow(self, payload) -> None:
         if not self.timer.claim_follow_reward(payload.user.id):
